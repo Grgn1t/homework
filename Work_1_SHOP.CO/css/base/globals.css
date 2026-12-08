@@ -1,0 +1,19 @@
+.page {
+    font-family: Satoshi, sans-serif;
+    font-weight: 400;
+    color: var(--secondary-color);
+}
+
+.page__body {
+    min-width: 375px;
+    min-height: 200vh;
+}
+
+.page__body--no-scroll {
+    overflow-y: hidden;
+}
+
+.container {
+    width: min(var(--container-width), 100% - var(--container-padding) * 2);
+    margin-inline: auto;
+}
