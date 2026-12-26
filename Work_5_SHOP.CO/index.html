@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html class="page" lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="icon" href="./icons/shop.co-favicon-32x32.svg" type="image/svg+xml">
+    <script defer src="./js/index.js" type="module"></script>
+    <title>SHOP.CO</title>
+</head>
+<body class="page__body">
+    <aside class="aside">
+        <div class="aside__container container">
+            <p class="aside__text">
+                <span class="aside__text-main">Зарегестрируйтесь и получите скидку 20% на первую покупку.</span> 
+                <a class="aside__link" href="#">Зарегестрироваться сейчас</a>
+            </p>
+            <button>
+                <svg class="aside__cross" width="20" height="20">
+                    <use 
+                        aria-label="Закрыть"
+                        href="./icons/sprite.svg#cross-white"
+                    ></use> 
+                </svg>
+            </button>
+        </div>    
+    </aside>
+    <header class="header">
+        <div class="container header__container">
+            <button class="header__burger burger" aria-expanded="false" aria-controls="header__menu">
+                <svg width="24" height="24">
+                     <use 
+                        class="burger__icon-menu" aria-label="Открыть меню"
+                        href="./icons/sprite.svg#menu-burger"
+                    ></use>
+                    <use 
+                        class="burger__icon-cross" aria-label="Закрыть меню"
+                        href="./icons/sprite.svg#cross"
+                    ></use>  
+                </svg>
+            </button>
+            <a href="#" class="logo header__logo">
+                <img src="./icons/logo-icon.svg" width="160" height="22" alt="Логотип SHOP.CO">
+            </a>
+            <nav class="menu header__menu" id="header-menu">
+                <ul class="menu__list">
+                    <li class="menu__item">
+                        <a class="menu__link" href="#shop">Магазин 
+                            <svg class="menu__link-arrow"  width="16" height="16">
+                                <use 
+                                    href="./icons/sprite.svg#arrow"
+                                ></use> 
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__link" href="#discounts">Скидки</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__link" href="#new-arrivals">Новые поступления</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__link" href="#brands">Бренды</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header__controls">
+                 <div class="header__controls-search">
+                    <div>
+                        <svg width="24" height="24">
+                           <use 
+                           class="header__actions-button" 
+                           href="./icons/sprite.svg#search"
+                           ></use> 
+                        </svg>
+                    </div>
+                    <input class="header__search-input" type="search" placeholder="Искать товары...">
+                 </div>
+                <div class="header__actions">
+                    <button class="header__actions-button-search" aria-label="Искать товары...">
+                        <svg width="24" height="24">
+                           <use 
+                           class="header__actions-button" 
+                           href="./icons/sprite.svg#search-icon"
+                           ></use> 
+                        </svg>
+                    </button>
+                    <button class="header__actions-button" aria-label="Корзина">
+                        <svg width="24" height="24">
+                           <use 
+                           class="header__actions-button" 
+                           href="./icons/sprite.svg#basket"
+                           ></use> 
+                        </svg>
+                    </button>
+                    <button class="header__actions-button" aria-label="Профиль">
+                        <svg width="24" height="24">
+                           <use 
+                           class="header__actions-button" 
+                           href="./icons/sprite.svg#profile"
+                           ></use> 
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__container container">
+                <div class="hero__info">
+                    <h1 class="hero__title">НАЙДИ ОДЕЖДУ КОТОРАЯ ВЫРАЗИТ ТВОЙ СТИЛЬ</h1>
+                    <p class="hero__text text-regular">
+                        Просмотрите наш набор тщательно сделанной одежды, созданный чтобы подчеркнуть ваш индивидуальный стиль.
+                    </p>
+                    <button class="hero__info-button"
+                            data-modal-button="buy"
+                            data-modal-speed="300">
+                        Купить сейчас
+                    </button>
+                    <div>
+                        <ul class="hero__info-list">
+                            <li class="hero__info-item">
+                                <h3 class="statistics-item">200+</h3>
+                                <p class="statistics-text text-regular">Всемирных брендов</p>
+                            </li>
+                            <li class="hero__info-item">
+                                <h3 class="statistics-item">2,000+</h3>
+                                <p class="statistics-text text-regular">Качественных товаров</p>
+                            </li>
+                            <li class="hero__info-item">
+                                <h3 class="statistics-item">30,000+</h3>
+                                <p class="statistics-text text-regular">Счастливых клиентов</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>  
+            </div>
+        </section>
+        <section class="brands" aria-label="Бренды-партнёры">
+            <div class="brands__container container">
+                <ul class="brands__list">
+                    <li class="brands__item">
+                        <img class="brands__logo" src="./icons/versace-icon.svg" width="167" height="34" alt="Versace">
+                    </li>
+                    <li class="brands__item">
+                        <img class="brands__logo" src="./icons/zara-icon.svg" width="91" height="38" alt="Zara">
+                    </li>
+                    <li class="brands__item">
+                        <img class="brands__logo" src="./icons/gucci-icon.svg" width="156" height="36" alt="Gucci">
+                    </li>
+                    <li class="brands__item">
+                        <img class="brands__logo" src="./icons/prada-icon.svg" width="194" height="32" alt="Prada">
+                    </li>
+                    <li class="brands__item">
+                        <img class="brands__logo" src="./icons/calvin-klein-icon.svg" width="206" height="33" alt="Calvin Klein">
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="arrivals" id="new-arrivals">
+        <div class="arrivals__container container">
+            <h2 class="arrivals__title title-md">Новые поступления</h2>
+            <div class="arrivals__list">
+                <article class="arrivals__card">
+                    <a class="arrivals__card-link" href="#">
+                        <header class="arrivals__card-header">
+                            <div class="arrivals__card-img-wrapper">
+                                <img class="arrivals__card-img" src="./images/arrivals/arrivals-img-1.png" width="295" height="298" loading="lazy" alt="Чёрная футболка">
+                            </div>
+                        </header>
+                        <footer class="arrivals__card-footer">
+                            <h3 class="arrivals__card-title">Футболка с лентой</h3>
+                            <div class="arrivals__card-rating" role="img" aria-label="Рейтинг 4.5 из 5">
+                                <div class="arrivals__card-stars" aria-hidden="true">
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star-half"></use></svg>
+                                </div>
+                                <p class="arrivals__card-rating-value">4.5<span class="arrivals__card-rating-max">/5</span></p>
+                            </div>
+                            <div class="arrivals__card-prices">
+                                <p class="arrivals__card-price">₽5000</p>
+                            </div>
+                        </footer>
+                    </a>
+                </article>
+
+                <article class="arrivals__card">
+                    <a class="arrivals__card-link" href="#">
+                        <header class="arrivals__card-header">
+                            <div class="arrivals__card-img-wrapper">
+                                <img class="arrivals__card-img" src="./images/arrivals/arrivals-img-2.png" width="295" height="298" loading="lazy" alt="Узкие синие джинсы">
+                            </div>
+                        </header>
+                        <footer class="arrivals__card-footer">
+                            <h3 class="arrivals__card-title">Узкие джинсы</h3>
+                            <div class="arrivals__card-rating" role="img" aria-label="Рейтинг 3.5 из 5">
+                                <div class="arrivals__card-stars" aria-hidden="true">
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star-half"></use></svg>
+                                </div>
+                                <p class="arrivals__card-rating-value">3.5<span class="arrivals__card-rating-max">/5</span></p>
+                            </div>
+                            <div class="arrivals__card-prices">
+                                <p class="arrivals__card-price">₽5000</p>
+                                <del class="arrivals__card-price-old">₽6000</del>
+                                <span class="arrivals__card-discount">-20%</span>
+                            </div>
+                        </footer>
+                    </a>
+                </article>
+
+                <article class="arrivals__card">
+                    <a class="arrivals__card-link" href="#">
+                        <header class="arrivals__card-header">
+                            <div class="arrivals__card-img-wrapper">
+                                <img class="arrivals__card-img" src="./images/arrivals/arrivals-img-3.png" width="295" height="298" loading="lazy" alt="Клетчатая рубашка в красно-синюю клетку">
+                            </div>
+                        </header>
+                        <footer class="arrivals__card-footer">
+                            <h3 class="arrivals__card-title">Клетчатая рубашка</h3>
+                            <div class="arrivals__card-rating" role="img" aria-label="Рейтинг 4.5 из 5">
+                                <div class="arrivals__card-stars" aria-hidden="true">
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star-half"></use></svg>
+                                </div>
+                                <p class="arrivals__card-rating-value">4.5<span class="arrivals__card-rating-max">/5</span></p>
+                            </div>
+                            <div class="arrivals__card-prices">
+                                <p class="arrivals__card-price">₽7000</p>
+                            </div>
+                        </footer>
+                    </a>
+                </article>
+
+                <article class="arrivals__card">
+                    <a class="arrivals__card-link" href="#">
+                        <header class="arrivals__card-header">
+                            <div class="arrivals__card-img-wrapper">
+                                <img class="arrivals__card-img" src="./images/arrivals/arrivals-img-4.png" width="295" height="298" loading="lazy" alt="Оранжевая футболка с чёрными рукавами и полосами">
+                            </div>
+                        </header>
+                        <footer class="arrivals__card-footer">
+                            <h3 class="arrivals__card-title">Футболка с полосами</h3>
+                            <div class="arrivals__card-rating" role="img" aria-label="Рейтинг 4.5 из 5">
+                                <div class="arrivals__card-stars" aria-hidden="true">
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    <svg width="19" height="19"><use href="./icons/sprite.svg#star-half"></use></svg>
+                                </div>
+                                <p class="arrivals__card-rating-value">4.5<span class="arrivals__card-rating-max">/5</span></p>
+                            </div>
+                            <div class="arrivals__card-prices">
+                                <p class="arrivals__card-price">₽6000</p>
+                                <del class="arrivals__card-price-old">₽8000</del>
+                                <span class="arrivals__card-discount">-30%</span>
+                            </div>
+                        </footer>
+                    </a>
+                </article>
+            </div>
+                <a class="arrivals__button" href="#">Посмотреть всё</a>
+            </div>
+        </section>
+        <section class="leaders">
+            <div class="container leaders__container">
+                <h2 class="leaders__title title-md">Лидеры продаж</h2>
+                <div class="leaders__list">
+
+                    <article class="leaders__card">
+                        <a class="leaders__card-link" href="#">
+                            <header class="leaders__card-header">
+                                <div class="leaders__card-img-wrapper">
+                                    <img class="leaders__card-img" src="./images/leaders/leaders-img-1.png" width="295" height="298" loading="lazy" alt="Зелёная рубашка в полоску">
+                                </div>
+                            </header>
+                            <footer class="leaders__card-footer">
+                                <h3 class="leaders__card-title">Рубашка в полоску</h3>
+                                <div class="leaders__card-rating" role="img" aria-label="Рейтинг 5.0 из 5">
+                                    <div class="leaders__card-stars" aria-hidden="true">
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    </div>
+                                    <p class="leaders__card-rating-value">5.0<span class="leaders__card-rating-max">/5</span></p>
+                                </div>
+                                <div class="leaders__card-prices">
+                                    <p class="leaders__card-price">₽5000</p>
+                                    <del class="leaders__card-price-old">₽6000</del>
+                                    <span class="leaders__card-discount">-20%</span>
+                                </div>
+                            </footer>
+                        </a>
+                    </article>
+
+                    <article class="leaders__card">
+                        <a class="leaders__card-link" href="#">
+                            <header class="leaders__card-header">
+                                <div class="leaders__card-img-wrapper">
+                                    <img class="leaders__card-img" src="./images/leaders/leaders-img-2.png" width="295" height="298" loading="lazy" alt="Оранжевая футболка с надписью Courage">
+                                </div>
+                            </header>
+                            <footer class="leaders__card-footer">
+                                <h3 class="leaders__card-title">Футболка «Courage»</h3>
+                                <div class="leaders__card-rating" role="img" aria-label="Рейтинг 4.0 из 5">
+                                    <div class="leaders__card-stars" aria-hidden="true">
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    </div>
+                                    <p class="leaders__card-rating-value">4.0<span class="leaders__card-rating-max">/5</span></p>
+                                </div>
+                                <div class="leaders__card-prices">
+                                    <p class="leaders__card-price">₽5000</p>
+                                </div>
+                            </footer>
+                        </a>
+                    </article>
+
+                    <article class="leaders__card">
+                        <a class="leaders__card-link" href="#">
+                            <header class="leaders__card-header">
+                                <div class="leaders__card-img-wrapper">
+                                    <img class="leaders__card-img" src="./images/leaders/leaders-img-3.png" width="295" height="298" loading="lazy" alt="Свободные джинсовые бермуды">
+                                </div>
+                            </header>
+                            <footer class="leaders__card-footer">
+                                <h3 class="leaders__card-title">Свободные бермуды</h3>
+                                <div class="leaders__card-rating" role="img" aria-label="Рейтинг 3.0 из 5">
+                                    <div class="leaders__card-stars" aria-hidden="true">
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                    </div>
+                                    <p class="leaders__card-rating-value">3.0<span class="leaders__card-rating-max">/5</span></p>
+                                </div>
+                                <div class="leaders__card-prices">
+                                    <p class="leaders__card-price">₽4000</p>
+                                </div>
+                            </footer>
+                        </a>
+                    </article>
+
+                    <article class="leaders__card">
+                        <a class="leaders__card-link" href="#">
+                            <header class="leaders__card-header">
+                                <div class="leaders__card-img-wrapper">
+                                    <img class="leaders__card-img" src="./images/leaders/leaders-img-4.png" width="295" height="298" loading="lazy" alt="Потертые чёрные узкие джинсы">
+                                </div>
+                            </header>
+                            <footer class="leaders__card-footer">
+                                <h3 class="leaders__card-title">Потертые узкие джинсы</h3>
+                                <div class="leaders__card-rating" role="img" aria-label="Рейтинг 4.5 из 5">
+                                    <div class="leaders__card-stars" aria-hidden="true">
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star"></use></svg>
+                                        <svg width="19" height="19"><use href="./icons/sprite.svg#star-half"></use></svg>
+                                    </div>
+                                    <p class="leaders__card-rating-value">4.5<span class="leaders__card-rating-max">/5</span></p>
+                                </div>
+                                <div class="leaders__card-prices">
+                                    <p class="leaders__card-price">₽7000</p>
+                                </div>
+                            </footer>
+                        </a>
+                    </article>
+
+                </div>
+                <a class="leaders__button" href="#">Посмотреть всё</a>
+            </div>
+        </section>
+        <section class="style">
+            <div class="style__container container">
+                <div class="style__wrapper">
+                    <h2 class="style__title title-md"><span class="style__title-wrap">Выбери</span class="style__title-wrap"><span>свой стиль</span></h2>
+                    <ul class="style__list">
+
+                        <li class="style__item style__item-casual">
+                            <a class="style__card-link" href="#">
+                                <h3 class="style__card-title">Свободный</h3>
+                                <img class="style__card-img" src="./images/style/style-img-1.png" width="407" height="289" loading="lazy" alt="Мужчина в светлой футболке с карманом">
+                            </a>
+                        </li>
+
+                        <li class="style__item style__item-formal">
+                            <a class="style__card-link" href="#">
+                                <h3 class="style__card-title">Формальный</h3>
+                                <img class="style__card-img" src="./images/style/style-img-2.png" width="684" height="289" loading="lazy" alt="Мужчина в клетчатом пиджаке и белой рубашке">
+                            </a>
+                        </li>
+
+                        <li class="style__item style__item-evening">
+                            <a class="style__card-link" href="#">
+                                <h3 class="style__card-title">Вечерний</h3>
+                                <img class="style__card-img" src="./images/style/style-img-3.png" width="684" height="289" loading="lazy" alt="Девушка в светлом вязаном свитере">
+                            </a>
+                        </li>
+
+                        <li class="style__item style__item-sport">
+                            <a class="style__card-link" href="#">
+                                <h3 class="style__card-title">Спорт</h3>
+                                <img class="style__card-img" src="./images/style/style-img-4.png" width="407" height="289" loading="lazy" alt="Мужчина в синей майке с гантелью">
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="feedback">
+            <div class="container">
+                <div class="feedback__header">
+                <h2 class="feedback__title title-md">Что о нас говорят</h2>
+                <div class="feedback__controls">
+                    <button class="feedback__button feedback__button--prev" type="button" aria-label="Предыдущий отзыв">
+                        <svg width="19" height="16"><use href="./icons/sprite.svg#arrow-left"></use></svg>
+                    </button>
+                    <button class="feedback__button feedback__button--next" type="button" aria-label="Следующий отзыв">
+                        <svg width="19" height="16"><use href="./icons/sprite.svg#arrow-right"></use></svg>
+                    </button>
+                </div>
+
+                </div>
+                <div class="feedback__viewport">
+                    <div class="feedback__slider">
+                        <ul class="feedback__list">
+                            <li class="feedback__item">
+                                <div class="feedback__card">
+                                    <div class="feedback__rating" role="img" aria-label="Оценка 5 из 5">
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                    </div>
+                                    <h3 class="feedback__name">
+                                    Артём Б.
+                                    <svg width="20" height="20"><use href="./icons/sprite.svg#verified"></use></svg>
+                                    </h3>
+                                    <p class="feedback__text">
+                                    «Я поражён качеством и стилем одежды, которую получил от Shop.co. От повседневной одежды до элегантных платьев — каждая вещь, которую я купил, превзошла мои ожидания.»
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="feedback__item">
+                                <div class="feedback__card">
+                                    <div class="feedback__rating" role="img" aria-label="Оценка 5 из 5">
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                    </div>
+                                    <h3 class="feedback__name">
+                                    Виталий У.
+                                    <svg width="20" height="20"><use href="./icons/sprite.svg#verified"></use></svg>
+                                    </h3>
+                                    <p class="feedback__text">
+                                    «Я в восторге от качества и стиля одежды, которую получил от Shop.co. От повседневных вещей до элегантных платьев — каждая покупка превзошла мои ожидания.»
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="feedback__item">
+                                <div class="feedback__card">
+                                    <div class="feedback__rating" role="img" aria-label="Оценка 5 из 5">
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                    </div>
+                                    <h3 class="feedback__name">
+                                    Даниил В.
+                                    <svg width="20" height="20"><use href="./icons/sprite.svg#verified"></use></svg>
+                                    </h3>
+                                    <p class="feedback__text">
+                                    «Раньше было трудно найти одежду под мой стиль, пока я не открыл Shop.co. Их ассортимент впечатляет и подходит для разных вкусов и случаев.»
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="feedback__item">
+                                <div class="feedback__card">
+                                    <div class="feedback__rating" role="img" aria-label="Оценка 5 из 5">
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                    </div>
+                                    <h3 class="feedback__name">
+                                    Альберт Б.
+                                    <svg width="20" height="20"><use href="./icons/sprite.svg#verified"></use></svg>
+                                    </h3>
+                                    <p class="feedback__text">
+                                    «Я всегда ищу уникальные модные вещи и был рад открыть для себя Shop.co. Их выбор одежды очень разнообразен и полностью соответствует последним модным трендам.»
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="feedback__item">
+                                <div class="feedback__card">
+                                    <div class="feedback__rating" role="img" aria-label="Оценка 5 из 5">
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                        <svg width="22" height="22"><use href="./icons/sprite.svg#feedback-star"></use></svg>
+                                    </div>
+                                    <h3 class="feedback__name">
+                                    Матвей К.
+                                    <svg width="20" height="20"><use href="./icons/sprite.svg#verified"></use></svg>
+                                    </h3>
+                                    <p class="feedback__text">
+                                    «Я всегда ищу уникальные модные вещи и рад, что открыл Shop.co. Их ассортимент одежды разнообразен и полностью соответствует последним модным тенденциям.»
+                                    </p>
+                                </div>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                </div>    
+            </div>
+        </section>
+        <section class="subscription">
+            <div class="container">
+                <div class="subscription__wrapper">
+                    <h2 class="subscription__title">Будьте в курсе всех последних новостей</h2>
+                    <form class="subscription__form" action="#" method="post">
+                        <label class="subscription__field">
+                            <span class="subscription__label">Ваша почта</span>
+                            <svg class="subscription__icon" width="21" height="16"><use href="./icons/sprite.svg#mail"></use></svg>
+                            <input
+                                class="subscription__input"
+                                type="email"
+                                name="email"
+                                placeholder="Ваша почта"
+                                autocomplete="email"
+                                required
+                            />
+                        </label>
+                        <button class="subscription__button" type="submit">Подписаться на рассылку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>  
+    <footer class="footer">
+            <div class="container">
+                <div class="footer__top">
+                    <div class="footer__brand">
+                        <a class="footer__logo" href="./" aria-label="Shop.co, на главную">
+                            <img src="./icons/logo-icon.svg" width="160" height="22" alt="Логотип SHOP.CO">
+                        </a>
+                        <p class="footer__description">
+                            У нас есть одежда, что подходит вашему стилю и которой можно гордиться. Для женщин и мужчин.
+                        </p>
+                        <ul class="footer__socials">
+                            <li class="footer__socials-item">
+                                <a class="footer__social-link" href="#" aria-label="Twitter">
+                                    <svg class="footer__social-svg" width="28" height="28" aria-hidden="true"><use href="./icons/footer-sprite.svg#twitter"></use></svg>
+                                </a>
+                            </li>
+                            <li class="footer__socials-item">
+                                <a class="footer__social-link" href="#" aria-label="Facebook">
+                                    <svg class="footer__social-svg" width="28" height="28" aria-hidden="true"><use href="./icons/footer-sprite.svg#facebook"></use></svg>
+                                </a>
+                            </li>
+                            <li class="footer__socials-item">
+                                <a class="footer__social-link" href="#" aria-label="Instagram">
+                                    <svg class="footer__social-svg" width="28" height="28" aria-hidden="true"><use href="./icons/footer-sprite.svg#instagram"></use></svg>
+                                </a>
+                            </li>
+                            <li class="footer__socials-item">
+                                <a class="footer__social-link" href="#" aria-label="GitHub">
+                                    <svg class="footer__social-svg" width="28" height="28" aria-hidden="true"><use href="./icons/footer-sprite.svg#github"></use></svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <nav class="footer__nav" aria-labelledby="footer-company">
+                        <h3 class="footer__nav-title" id="footer-company">Компания</h3>
+                        <ul class="footer__nav-list">
+                            <li><a class="footer__nav-link" href="#">О нас</a></li>
+                            <li><a class="footer__nav-link" href="#">Функции</a></li>
+                            <li><a class="footer__nav-link" href="#">Работы</a></li>
+                            <li><a class="footer__nav-link" href="#">Карьера</a></li>
+                        </ul>
+                    </nav>
+
+                    <nav class="footer__nav" aria-labelledby="footer-help">
+                        <h3 class="footer__nav-title" id="footer-help">Помощь</h3>
+                        <ul class="footer__nav-list">
+                            <li><a class="footer__nav-link" href="#">Поддержка</a></li>
+                            <li><a class="footer__nav-link" href="#">Доставка</a></li>
+                            <li><a class="footer__nav-link" href="#">Условия</a></li>
+                            <li><a class="footer__nav-link" href="#">Политика</a></li>
+                        </ul>
+                    </nav>
+
+                    <nav class="footer__nav" aria-labelledby="footer-faq">
+                        <h3 class="footer__nav-title" id="footer-faq">Вопросы</h3>
+                        <ul class="footer__nav-list">
+                            <li><a class="footer__nav-link" href="#">Аккаунт</a></li>
+                            <li><a class="footer__nav-link" href="#">О доставке</a></li>
+                            <li><a class="footer__nav-link" href="#">Заказы</a></li>
+                            <li><a class="footer__nav-link" href="#">Платежи</a></li>
+                        </ul>
+                    </nav>
+
+                    <nav class="footer__nav" aria-labelledby="footer-resources">
+                        <h3 class="footer__nav-title" id="footer-resources">Ресурсы</h3>
+                        <ul class="footer__nav-list">
+                            <li><a class="footer__nav-link" href="#">Бесплатные книги</a></li>
+                            <li><a class="footer__nav-link" href="#">Уроки</a></li>
+                            <li><a class="footer__nav-link" href="#">Блог</a></li>
+                            <li><a class="footer__nav-link" href="#">Плейлист на YouTube</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copyright">Shop.co © 2000-2023, Все права защищены</p>
+                    <ul class="footer__payments">
+                        <li><svg width="65" height="49" role="img" aria-label="Visa"><use href="./icons/visa.svg"></use></svg></li>
+                        <li><svg width="65" height="49" role="img" aria-label="Mastercard"><use href="./icons/mastercard.svg"></use></svg></li>
+                        <li><svg width="65" height="49" role="img" aria-label="PayPal"><use href="./icons/paypal.svg"></use></svg></li>
+                        <li><svg width="65" height="49" role="img" aria-label="Apple Pay"><use href="./icons/apple-pay.svg"></use></svg></li>
+                        <li><svg width="65" height="49" role="img" aria-label="Google Pay"><use href="./icons/google-pay.svg"></use></svg></li>
+                    </ul>
+                </div>
+            </div>
+    </footer> 
+    <div class="modal">
+			<div class="modal__window modal-buy" data-modal-window="buy">
+				<button
+					class="modal__close"
+					aria-label="Закрыть"
+					title="Закрыть"
+					data-modal-close
+				>
+					<svg width="24" height="24">
+						<use href="./icons/sprite.svg#cross"></use>
+					</svg>
+				</button>
+				<div class="modal__content modal-buy__content">
+					<h3 class="modal-buy__title title-sm">Заявка на заказ</h3>
+					<form class="modal-buy__form">
+						<label class="modal-buy__label">
+							<input
+								class="modal-buy__input"
+								type="text"
+								placeholder="Ваше имя"
+								name="name"
+								required
+							/>
+						</label>
+						<label class="modal-buy__label">
+							<input
+								class="modal-buy__input"
+								type="tel"
+								placeholder="Номер телефона"
+								name="phone"
+								required
+							/>
+						</label>
+						<label class="modal-buy__label">
+							<input
+								class="modal-buy__input"
+								type="email"
+								placeholder="E-mail"
+								name="email"
+								required
+							/>
+						</label>
+						<button class="modal-buy__submit">Отправить</button>
+					</form>
+				</div>
+			</div>
+		</div> 
+</body>
+</html>

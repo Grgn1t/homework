@@ -1,0 +1,116 @@
+.modal-buy {
+    text-align: left;
+}
+
+@media (width > 576px) {
+    .modal-buy {
+        width: min(640px, 80%);
+    }
+}
+
+.modal-buy__content {
+    max-width: 448px;
+    margin: 0 auto;
+}
+
+.modal-buy__title {
+    text-align: center;
+    color: var(--secondary-color);
+}
+
+@media (width > 576px) {
+    .modal-buy__title {
+        margin-bottom: 40px;
+    }
+}
+
+@media (width <= 576px) {
+    .modal-buy__title {
+        margin-bottom: 28px;
+    }
+}
+
+.modal-buy__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-buy__label {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.modal-buy__input {
+    display: block;
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 62px;
+    font: inherit;
+    color: var(--secondary-color);
+    background-color: var(--card-color);
+    transition: border-color var(--transition-time);
+}
+
+@media (width > 576px) {
+    .modal-buy__input {
+        padding: 16px 24px;
+        font-size: 16px;
+    }
+}
+
+@media (width <= 576px) {
+    .modal-buy__input {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+}
+
+.modal-buy__input::placeholder {
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-buy__input:focus-visible {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.modal-buy__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 62px;
+    font: inherit;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 130%;
+    color: var(--main-color);
+    background-color: var(--secondary-color);
+    cursor: pointer;
+    transition: opacity var(--transition-time);
+}
+
+@media (any-hover: hover) {
+    .modal-buy__submit:hover {
+        opacity: 0.85;
+    }
+}
+
+.modal-buy__submit:focus-visible {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+}
+
+@media (width > 576px) {
+    .modal-buy__submit {
+        margin-top: 28px;
+        padding: 16px 20px;
+    }
+}
+
+@media (width <= 576px) {
+    .modal-buy__submit {
+        margin-top: 20px;
+        padding: 14px 20px;
+    }
+}
